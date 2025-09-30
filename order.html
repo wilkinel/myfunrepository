@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/style-custom-wilkinel.css">
+    <title>Order - Kippy's Palace</title>
+</head>
+<body>
+    <h1>Kippy's Palace</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="menu-order.html">Interactive menu</a></li>
+            <li><a class="active" href="order.html">Order</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Place Your Order</h2>
+        <form method="post" action="order.php">
+            <!-- Customer Info -->
+            <fieldset>
+                <legend>Customer Info</legend>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="General Chungus" required>
+                <br>
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="123-456-7890">
+            </fieldset>
+
+            <!-- Food Order -->
+            <fieldset>
+                <legend>Food Order</legend>
+                <label for="entree">Entrée:</label>
+                <select id="entree" name="entree" required>
+                    <option value="" disabled selected>Select an entrée</option>
+                    <option value="Medium Pizza">Medium Pizza</option>
+                    <option value="Sandwich">Sandwich</option>
+                    <option value="Kippburger">Kippburger</option>
+                    <option value="Problem Package">Problem Package</option>
+                    <option value="Kip Jr. Meal">Kip Jr. Meal</option>
+                </select>
+                <br>
+                <label for="beverage">Beverage:</label>
+                <select id="beverage" name="beverage">
+                    <option value="" disabled selected>Select a beverage</option>
+                    <option value="Mountain Dew">Mountain Dew</option>
+                    <option value="Gamer Juice">Gamer Juice</option>
+                    <option value="Iced Kippy">Iced Kippy</option>
+                </select>
+                <br>
+                <label for="dessert">Dessert:</label>
+                <select id="dessert" name="dessert">
+                    <option value="" disabled selected>Select a dessert</option>
+                    <option value="Kippy Cake">Kippy Cake</option>
+                    <option value="Ali's Lady-Finger Tiramisu">Ali's Lady-Finger Tiramisu</option>
+                    <option value="Kippy Shake">Kippy Shake</option>
+                </select>
+                <br>
+                <label>Add-ons:</label>
+                <label for="Kippy Sauce">Kippy's Special Sauce</label>
+                <input type="checkbox" id="Kippy Sauce" name="addons[]" value="Kippy Sauce">
+                <label for="Fermented Onion">Fermented Onion</label>
+                <input type="checkbox" id="Fermented Onion" name="addons[]" value="Fermented Onion">
+                <label for="Rainbow Utensils">Rainbow Utensils</label>
+                <input type="checkbox" id="Rainbow Utensils" name="addons[]" value="Rainbow Utensils">
+                <label for="Pride-themed Napkin">Pride-themed Napkin</label>
+                <input type="checkbox" id="Pride-themed Napkin" name="addons[]" value="Pride-themed Napkin">
+                <br>
+                <label for="total">Total:</label>
+                <input type="text" id="total" name="total" value="$0.00" readonly>
+            </fieldset>
+            <!-- Dining Preferences -->
+            <fieldset>
+                <legend>Dining Preferences</legend>
+                <label>Dining Method:</label>
+                <label for="Pickup">Pick-up</label>
+                <input type="radio" id="Pickup" name="dining" value="Pickup" required>
+                <label for="Delivery">Delivery</label>
+                <input type="radio" id="Delivery" name="dining" value="Delivery">
+                <label for="eat_in">Eat-in</label>
+                <input type="radio" id="Eat in" name="dining" value="Eat in">
+                <br>
+                <label for="time">Pick-up/Delivery Time:</label>
+                <input type="time" id="time" name="time" required>
+                <br>
+                <label for="instructions">Special Instructions:</label>
+                <textarea id="instructions" name="instructions" placeholder="Optional (e.g., address or table number)"></textarea>
+            </fieldset>
+<!-- Submit Button -->
+<input type="submit" value="Submit Order">
+</form>
+</main>
+
+<footer>
+<p>&copy; 2025 Kippy's Palace. All rights reserved.</p>
+<p>Created by: Ella Wilkinson</p>
+</footer>
+</body>
+</html>

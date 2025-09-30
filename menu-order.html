@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/style-custom-wilkinel.css">
+    <link rel="stylesheet" href="styles/style-menu-wilkinel.css">
+    <title>Order - Kippy's Palace</title>
+</head>
+<body>
+    <h1>Menu - Kippy's Palace</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a class="active" href="menu-order.html">Interactive menu</a></li>
+            <li><a href="order.html">Order</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-layout">
+        <main>
+            <!-- Entrées Section -->
+            <h2>Entrées</h2>
+            <section class="menu-grid entree-grid">
+                <div class="menu-item" data-category="entree" data-name="Medium Pizza" data-price="18.99">
+                    <img src="images/medium_pizza.jpg" alt="Medium Pizza">
+                    <h3>Medium Pizza</h3>
+                    <p>Delicious Medium-Sized Pizza - Perfect for meal prepping!</p>
+                    <p class="price">$18.99</p>
+                    <div class="input-cancel">
+                        <input type="number" class="qty-input" min="1" style="display: none;">
+                        <div class="check-it" style="display: none;">✔</div>
+                        <div class="cancel-x" style="display: none;">❌</div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="entree" data-name="Sandwich" data-price="15.99">
+                    <img src="images/sandwich.jpg" alt="Sandwich">
+                    <h3>Sandwich</h3>
+                    <p>Yummy Special</p>
+                    <p class="price">$15.99</p>
+                    <div class="input-cancel">
+                        <input type="number" class="qty-input" min="1" style="display: none;">
+                        <div class="check-it" style="display: none;">✔</div>
+                        <div class="cancel-x" style="display: none;">❌</div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="entree" data-name="Kippburger" data-price="12.99">
+                    <img src="images/kippburger.jpg" alt="Kippburger">
+                    <h3>Kippburger</h3>
+                    <p>Signature patty grilled to perfection by our pitmasters.</p>
+                    <p class="price">$12.99</p>
+                    <div class="input-cancel">
+                        <input type="number" class="qty-input" min="1" style="display: none;">
+                        <div class="check-it" style="display: none;">✔</div>
+                        <div class="cancel-x" style="display: none;">❌</div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="entree" data-name="Problem Package" data-price="99.99">
+                    <img src="images/problem_package.jpg" alt="Problem Package">
+                    <h3>Problem Package</h3>
+                    <p>Want a bit of everything? This includes one of everything off our menu (comes with free song cd).</p>
+                    <p class="price">$99.99</p>
+                    <div class="input-cancel">
+                        <input type="number" class="qty-input" min="1" style="display: none;">
+                        <div class="check-it" style="display: none;">✔</div>
+                        <div class="cancel-x" style="display: none;">❌</div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="entree" data-name="Kip Jr. Meal" data-price="10.99">
+                    <img src="images/jr_meal.jpg" alt="Kip Jr. Meal">
+                    <h3>Kip Jr. Meal</h3>
+                    <p>Your choice of 4 Kipnuggets or a Mini Kippburger with fries and sliced pears.</p>
+                    <p class="price">$10.99</p>
+                    <div class="input-cancel">
+                        <input type="number" class="qty-input" min="1" style="display: none;">
+                        <div class="check-it" style="display: none;">✔</div>
+                        <div class="cancel-x" style="display: none;">❌</div>
+                    </div>
+                </div>
+        
+            </section>
+
+            <!-- Beverages Section -->
+            <h2>Beverages</h2>
+            <section class="menu-grid beverage-grid">
+                <div class="menu-item" data-category="beverage" data-name="Mountain Dew" data-price="2.50">
+                    <img src="images/mountain_dew.jpg" alt="Mountain Dew">
+                    <h3>Mountain Dew</h3>
+                    <p>Kentucky Gold!</p>
+                    <p class="price">$2.50</p>
+                    <div class="input-cancel">
+                        <input type="number" class="qty-input" min="1" style="display: none;">
+                        <div class="check-it" style="display: none;">✔</div>
+                        <div class="cancel-x" style="display: none;">❌</div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="beverage" data-name="Gamer Juice" data-price="2.75">
+                    <img src="images/gamer_juice.jpg" alt="Gamer Juice">
+                    <h3>Gamer Juice</h3>
+                    <p>Sponsored by Dubby!</p>
+                    <p class="price">$2.75</p>
+                    <div class="input-cancel">
+                        <input type="number" class="qty-input" min="1" style="display: none;">
+                        <div class="check-it" style="display: none;">✔</div>
+                        <div class="cancel-x" style="display: none;">❌</div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="beverage" data-name="Iced Kippy" data-price="3.00">
+                    <img src="images/iced_kippy.jpg" alt="Iced Kippy">
+                    <h3>Iced Kippy</h3>
+                    <p>Freshly squeezed and iced Kippy juice</p>
+                    <p class="price">$3.00</p>
+                    <div class="input-cancel">
+                        <input type="number" class="qty-input" min="1" style="display: none;">
+                        <div class="check-it" style="display: none;">✔</div>
+                        <div class="cancel-x" style="display: none;">❌</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Desserts Section -->
+            <h2>Desserts</h2>
+            <section class="menu-grid dessert-grid">
+                <div class="menu-item" data-category="dessert" data-name="Kippy Cake" data-price="6.50">
+                    <img src="images/kippy_cake.jpg" alt="Kippy Cake">
+                    <h3>Kippy Cake</h3>
+                    <p>Rich and moist cake made with Kippy's secret ingredient!</p>
+                    <p class="price">$6.50</p>
+                    <div class="input-cancel">
+                        <input type="number" class="qty-input" min="1" style="display: none;">
+                        <div class="check-it" style="display: none;">✔</div>
+                        <div class="cancel-x" style="display: none;">❌</div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="dessert" data-name="Ali's Lady-Finger Tiramisu" data-price="6.75">
+                    <img src="images/tiramisu.jpg" alt="Ali's Lady-Finger Tiramisu">
+                    <h3>Ali's Lady-Finger Tiramisu</h3>
+                    <p>Classic Tiramisu with Ali's signature lady-finger cakes</p>
+                    <p class="price">$6.75</p>
+                    <div class="input-cancel">
+                        <input type="number" class="qty-input" min="1" style="display: none;">
+                        <div class="check-it" style="display: none;">✔</div>
+                        <div class="cancel-x" style="display: none;">❌</div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="dessert" data-name="Kippy Shake" data-price="5.50">
+                    <img src="images/kippy_shake.jpg" alt="Kippy Shake">
+                    <h3>Kippy Shake</h3>
+                    <p>Freak ice cream topped with chocolate syrup and whipped cream</p>
+                    <p class="price">$6.75</p>
+                    <div class="input-cancel">
+                        <input type="number" class="qty-input" min="1" style="display: none;">
+                        <div class="check-it" style="display: none;">✔</div>
+                        <div class="cancel-x" style="display: none;">❌</div>
+                    </div>
+                </div>
+        
+            </section>
+            <!-- Order Form Section -->
+            <section class="order-form">
+                <h2>Order Form</h2>
+                <form method="post" action="menu-order.php">
+                    <!-- Customer Info -->
+                    <fieldset>
+                        <legend>Customer Info</legend>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="General Chungus" required>
+                        <br>
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="123-456-7890">
+                    </fieldset>
+                        <br>
+                        <label>Add-ons:</label>
+                        <label for="Kippy Sauce">Kippy's Special Sauce</label>
+                        <input type="checkbox" id="Kippy Sauce" name="addons[]" value="Kippy Sauce">
+                        <label for="Fermented Onion">Fermented Onion</label>
+                        <input type="checkbox" id="Fermented Onion" name="addons[]" value="Fermented Onion">
+                        <label for="Rainbow Utensils">Rainbow Utensils</label>
+                        <input type="checkbox" id="Rainbow Utensils" name="addons[]" value="Rainbow Utensils">
+                        <label for="Pride-themed Napkin">Pride-themed Napkin</label>
+                        <input type="checkbox" id="Pride-themed Napkin" name="addons[]" value="Pride-themed Napkin">
+                        <br>
+                        <label for="total">Total:</label>
+                        <input type="text" id="total" name="total" value="$0.00" readonly>
+                    </fieldset>
+                    <!-- Dining Preferences -->
+                    <fieldset>
+                        <legend>Dining Preferences</legend>
+                        <label>Dining Method:</label>
+                        <label for="Pickup">Pick-up</label>
+                        <input type="radio" id="Pickup" name="dining" value="Pickup" required>
+                        <label for="Delivery">Delivery</label>
+                        <input type="radio" id="Delivery" name="dining" value="Delivery">
+                        <label for="eat_in">Eat-in</label>
+                        <input type="radio" id="Eat in" name="dining" value="Eat in">
+                        <br>
+                        <label for="time">Pick-up/Delivery Time:</label>
+                        <input type="time" id="time" name="time" required>
+                        <br>
+                        <label for="instructions">Special Instructions:</label>
+                        <textarea id="instructions" name="instructions" placeholder="Optional (e.g., address or table number)"></textarea>
+                    </fieldset>
+                    <!-- Tip Section -->
+                    <fieldset>
+                        <legend>Tip</legend>
+                        <label>Select a Tip Percentage:</label>
+                        <br>
+                        <input type="radio" id="tip-10" name="tip-percentage" value="10">
+                        <label for="tip-10">10%</label>
+                        <br>
+                        <input type="radio" id="tip-15" name="tip-percentage" value="15">
+                        <label for="tip-15">15%</label>
+                        <br>
+                        <input type="radio" id="tip-20" name="tip-percentage" value="20">
+                        <label for="tip-20">20%</label>
+                        <br>
+                    </fieldset>
+                    <!-- Hidden Input for JSON -->
+                    <input type="hidden" name="orderJson" id="orderJson">
+
+                    <!-- Buttons -->
+                    <button type="button" id="previewBtn">Preview Receipt</button>
+                    <button type="submit">Submit Order</button>
+                </form>
+        </section>
+        </main>
+
+        <aside class="side-bar">
+            <div id= "sidebar">
+            <!-- Live Order Sidebar -->
+            <section class="live-order">
+                <h2>Live Order</h2>
+                <div class="entree-sb">
+                    <h3>Entrées</h3>
+                    <ul id="entree-list"></ul>
+                </div>
+                <div class="dessert-sb">
+                    <h3>Desserts</h3>
+                    <ul id="dessert-list"></ul>
+                </div>
+                <div class="beverage-sb">
+                    <h3>Beverages</h3>
+                    <ul id="beverage-list"></ul>
+                </div>
+            </section>
+
+            <!-- Placeholder for Receipt -->
+            <section class="receipt-section">
+                <h2>Receipt</h2>
+                <div id="receiptOutput"></div>
+                
+            </section>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Kippy's Palace. All rights reserved.</p>
+        <p>Created by: Ella Wilkinson</p>
+    </footer>
+    <script src="js/menu-interact.js" defer></script>
+</body>
+</html>

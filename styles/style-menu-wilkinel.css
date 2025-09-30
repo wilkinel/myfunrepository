@@ -1,0 +1,134 @@
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Responsive grid layout */
+    gap: 1rem; /* Space between grid items */
+    margin-bottom: 20px; /* Space below the grid */
+    padding: 1rem; /* Padding around the grid */
+}
+
+.menu-item {
+    border: 1px solid #ccc; /* Light gray border */
+    padding: 1rem; /* Space inside each menu item */
+    border-radius: 8px; /* Rounded corners */
+    text-align: center; /* Center-align text */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth background color transition */
+}
+
+.menu-item.selected {
+    border: 2px solid #007BFF; /* Blue border for selected items */
+    background-color: #E6F7FF; /* Light blue background for selected items */
+}
+
+.qty-input {
+    margin-top: 10px; /* Space above the quantity input */
+    width: 50px; /* Fixed width for the input box */
+}
+
+.order-form {
+    margin-top: 2rem;
+    padding: 1rem;
+    border: 2px solid var(--accent-color);
+    border-radius: var(--border-radius);
+    background-color: var(--light-bg);
+}
+
+.order-form h2 {
+    margin-bottom: 1rem;
+    color: var(--accent-color);
+}
+
+.order-form label {
+    display: block;
+    margin: 0.5rem 0;
+}
+
+.order-form input[type="text"],
+.order-form input[type="number"] {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius);
+}
+
+.order-form fieldset {
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius);
+    padding: 1rem;
+}
+
+.order-form legend {
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+.order-form button {
+    background-color: var(--accent-color);
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+}
+
+.order-form button:hover {
+    background-color: #e66a00;
+}
+
+.side-bar {
+    border: 2px solid red;
+}
+
+/* live order side bar */
+:root {
+  --accent-color: #f57c00;
+  --light-bg: #fff7ed;
+  --border-radius: 10px;
+  --side-padding: 1rem;
+  --gap-size: 2rem;
+}
+
+.page-layout {
+  display: flex;
+  gap: var(--gap-size);
+}
+
+.side-bar {
+  flex: 0.3;
+  border: 2px solid var(--accent-color);
+  border-radius: var(--border-radius);
+  padding: var(--side-padding);
+  background-color: var(--light-bg);
+}
+
+.live-order h2 {
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 0.5rem;
+}
+
+.live-order ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.live-order li {
+  margin: 0.3rem 0;
+}
+
+.input-cancel {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.check-it {
+  color: green;
+  cursor: pointer;
+}
+
+.cancel-x {
+  color: red;
+  cursor: pointer;
+}

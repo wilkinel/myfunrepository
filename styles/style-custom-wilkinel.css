@@ -1,0 +1,189 @@
+/* styles for the entrées table */
+#entree-table {
+  border: 2px solid #000000; /* border */
+    padding: 10px; /* spacing */
+    background-color: #ffffe6; /* light yellow background */
+  }
+/* Styles for the Kids table */
+#kids-table{
+    border: 2px solid #000000; /* black border */
+    padding: 10px; /* spacing */
+    background-color: #ffffe6; /* light yellow background */
+  }
+  
+/* Styles for the Beverages table */
+#beverage-table {
+  border: 2px solid #000000; /* black border */
+    background-color: #ffffe6; /* light yellow background */
+  }
+  
+/* Styles for the Desserts table */
+#dessert-table {
+  border: 2px solid #000000; /* black border */
+  background-color: #ffffe6; /* light yellow background */
+}
+  
+/* styles for dessert images */
+.dessert-img {
+    width: 100px; /* width */
+    border-radius: 10px; /* rounded corners */
+    margin: 10px 0; /* vertical spacing */
+  }
+
+/* styles for fieldsets */
+fieldset {
+    border: 2px solid #ff641c; /* orange border */
+    padding: 15px; /* adjust spacing as needed */
+    margin-bottom: 20px; /* space between fieldsets */
+    border-radius: 8px; /* rounded corners */
+  }
+  
+  /*styles for legends */
+  legend {
+    font-weight: bold;
+    color: #000000; /* Example: green text */
+    font-size: 1.2em; /* Slightly larger font size */
+  }
+  
+  /* styles for text inputs, select menus, and textareas */
+  input[type="text"],
+  input[type="tel"],
+  input[type="time"],
+  select,
+  textarea {
+    width: 100%; /* full width */
+    padding: 10px; /* inner spacing */
+    margin-top: 10px; /* space above */
+    margin-bottom: 15px; /* space below */
+    border: 1px solid #ccc; /* light gray border */
+    border-radius: 5px; /* rounded corners */
+    box-sizing: border-box; /* include padding in width */
+  }
+/* Styles for the submit button */
+input[type="submit"] {
+    background-color: #ff641c; /* orange background */
+    color: white; /* white text */
+    padding: 10px 20px; /* inner spacing */
+    border: none; /* remove border */
+    border-radius: 5px; /* rounded corners */
+    cursor: pointer; /* pointer cursor on hover */
+    font-size: 1em; /* adjust font size */
+  }
+  
+  input[type="submit"]:hover {
+    background-color: #d94c0b; /* Darker orange on hover */
+  }
+/* styles for the navigation bar */
+nav ul {
+    list-style-type: none; /* remove bullet points */
+    overflow: hidden; /* clear floats */
+    border: 1px solid #000000; /* black border */
+    background-color: #ff641c; /* orange background */
+    padding: 0; /* remove default padding */
+    margin: 0; /* remove default margin */
+  }
+  
+  nav li {
+    float: left; /* align items horizontally */
+  }
+  
+  nav li a {
+    display: block; /* make links block-level elements */
+    color: white; /* white text color */
+    text-align: center; /* center align text */
+    padding: 14px 20px; /* inner spacing */
+    text-decoration: none; /* remove underline */
+  }
+  
+  nav li a:hover:not(.active) {
+    background-color: #d94c0b; /* darker orange on hover */
+  }
+  nav li a.active {
+    color: white; /* white text for active link */
+    background-color: #f8844e; /* light orange for active link */
+  }
+  /* the main container that holds both the hours section and the map section side by side */
+.info-container {
+  display: flex;
+  gap: 2rem; /* Space between sections */
+  align-items: flex-start;
+  margin-top: 2rem;
+}
+
+/* the left column (hours & delivery info) */
+.hours-display {
+  flex: 1;
+  padding: 1rem;
+  background-color: #ffffff; /* white background */
+  border: 1px solid #ff641c; /* orange border */
+  border-radius: 8px;
+}
+
+/* the right column (map + controls) */
+.map-display {
+  flex: 2;
+}
+
+/* makes map images responsive, larger, and centered */
+.city-map {
+  width: 80%; /* increase the width to 80% of the container */
+  max-width: 600px; /* increase the maximum size */
+  border-radius: 8px; /* rounded corners */
+  border: 3px solid #ff641c; /* orange boarder */
+  transition: transform 0.3s ease; /* smooth hover effect */
+  display: block; /* ensure the image is treated as a block element */
+  margin: 0 auto; /* Center the image horizontally */
+}
+
+.city-map:hover {
+  transform: scale(1.1); /* slightly larger zoom on hover */
+}
+
+/* Map Box Styles */
+.map-box {
+  border: 1px solid #ff641c; /* orange border */
+  padding: 1.5rem; /* increase padding */
+  margin-top: 1.5rem; /* add more space above */
+  background-color: #ffffff; /* white background */
+  border-radius: 8px; /* rounded corners */
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.1); /* slightly larger shadow */
+  text-align: center; /* center align the content inside the map box */
+}
+/* styles for the address inside the map box */
+.map-label {
+  font-weight: bold; /* address bold */
+  color: #ff641c; /* address color is orange */
+  margin-bottom: 0.5rem; /* add spacing below the address */
+}
+/* Styles each radio button and its label inline */
+.map-display label {
+  margin-right: 1rem;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  cursor: pointer; /* pointer cursor for labels */
+  font-weight: bold;
+  color: #333; /* text color */
+}
+/* styles for the reviews section */
+.review {
+  border: 1px solid #ff641c; /* orange border */
+  padding: 1rem;
+  margin-bottom: 1.5rem; /* space between reviews */
+  border-radius: 8px; /* rounded corners */
+  background-color: #f9f9f9; /* white background */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* subtle shadow */
+}
+
+/* Styles for the star ratings */
+.review-stars {
+  font-size: 1.5em; /* larger font size for stars */
+  color: goldenrod; /* golden color for stars */
+  letter-spacing: 0.1em; /* add spacing between stars */
+  margin-bottom: 0.5rem; /* spacing below the stars */
+}
+
+/* improve readability of review text */
+.review p {
+  line-height: 1.6; /* increase line spacing */
+  color: #333; /* darker text color */
+}

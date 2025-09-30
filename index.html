@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/style-custom-wilkinel.css">
+    <link rel="stylesheet" href="styles/weather-map-style.css">
+    <title>Kippy's Palace - Home</title>
+</head>
+<body>
+    <h1>Kippy's Palace</h1>
+
+    <nav>
+        <ul>
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="menu-order.html">Interactive menu</a></li>
+            <li><a href="order.html">Order</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Welcome to Kippy's Palace</h2>
+        <section>
+          <h3>It started with one Kippy and a dream.</h3>
+          <p>A dream of a burger so good, you'd question everything you knew about condiments.</p>
+          <p>Kippy didn’t want fancy. Kippy didn’t want fast food sadness. Kippy wanted crispy edges, drippy cheese, and sauce served in unnecessarily small metal cups. So that’s what we made.</p>
+          <p>At Kippy’s Palace, your burger comes in a newspaper wrap, the walls are exposed brick because drywall is a lie, and the fries are hand-cut like they owe you money.</p>
+          <p>It’s nostalgic, but like...on purpose. It’s weird, but in a good way.</p>
+          <p>It’s the kind of place where your milkshake might be named after someone’s dog and your burger might come with a side of unsolicited wisdom.</p>
+          <p>Kippy’s Palace: one part comfort, one part chaos, all parts delicious.</p>
+        </section>
+
+        <div class="info-container">
+            <!-- hours & delivery -->
+            <div class="hours-display">
+                <h3>Hours & Delivery</h3>
+                <p>Monday - Friday: 10:00 AM - 9:00 PM</p>
+                <p>Saturday - Sunday: 11:00 AM - 10:00 PM</p>
+                <p>Delivery available within 10 miles.</p>
+            </div>
+
+            <!-- map display -->
+            <div class="map-box">
+                <!-- city selection -->
+            <div class="city-select">
+                <label><input type="radio" name="city" id="city-city1" value="city1" checked> Nampa, ID</label>
+                <label><input type="radio" name="city" id="city-city2" value="city2"> Wake Forest, NC</label>
+                <label><input type="radio" name="city" id="city-city3" value="city3"> Corvallis, OR</label>
+            </div>
+                <div class="map-label" id="map-address">1234 9th Ave St Nampa, ID</div>
+                <a id="map-link" href="https://www.google.com/maps/d/u/0/edit?mid=1hibPf5KJ9eKHahOsLEV6uo7TDGJaZVI&ll=43.58325547388636%2C-116.56963484116434&z=16" target="_blank">
+                    <img id="map-image" src="images/map-city1.jpg" alt="Map" class="city-map">
+                </a>
+                <div class="weather-display">
+                    <img id="weather-icon" src="images/cloudy-1-day.svg" alt="Weather Icon">
+                    <span id="temperature">72°F</span>
+                    <div id="patio-status">🌞 Patio is open!</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>(208)-800-1819</p>
+        <p>&copy; 2025 Kippy's Palace. All rights reserved.</p>
+        <p>Created by Ella Wilkinson</p>
+    </footer>
+    <script src="js/weather-time.js" defer></script>
+</body>
+</html>
